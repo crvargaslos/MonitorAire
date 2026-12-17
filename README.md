@@ -89,7 +89,7 @@ Las mediciones se expresan en microgramos por metro cúbico (µg/m³).
 La información obtenida por el sensor se transmite al ESP32-S3 mediante una comunicación serial UART y la entrada recibida es una trama de 16 bits, donde realiza su decodificación para obtener los valores correspondientes a cada concentración de material particulado. El microcontrolador identifica el encabezado de la trama, extrae los bytes correspondientes a cada medición y verifica que la información recibida sea válida mediante una comprobación de suma de verificación (checksum).
 Cuando el aire atraviesa la cámara de medición, las partículas interactúan con la luz emitida y el sistema óptico detecta la dispersión y utiliza el procesamiento interno del sensor para estimar la concentración de material particulado.
 
-![PMS3003](./images/imagePMS.png.png)
+![PMS3003](./images/imagePMS.png)
 
 #### 5.3. Sensor ambiental BME280
 
