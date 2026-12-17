@@ -1,0 +1,62 @@
+
+========== CALIDAD DEL AIRE ==========
+Ciclo anterior: 500 ms
+PMS3003 | PM1: 10 | PM2.5: 19 | PM10: 33 ug/m3
+MQ-7    | Aviso: 2.462 V fuera de la zona precisa del ADC
+MQ-7    | AO: 3.693 V | Rs: 343 ohm | R0 sugerido: 12 ohm
+MQ135   | AO: 3.616 V | Rs: 371 ohm | R0 sugerido: 594 ohm
+BME280  | T: 22.68 C | H: 50.81 % | P: 752.84 hPa
+DHT22   | T: 22.6 C | H: 54.3 %
+CSV,1507.7,10.00,19.00,33.00,2.46,,2.41,,22.68,50.81,752.84,22.60,54.30
+--- Tiempos (ms) | PMS: 0 | MQ7: 0 | MQ135: 0 | BME: 50 | DHT: 0 | Total: 50
+
+========== CALIDAD DEL AIRE ==========
+Ciclo anterior: 500 ms
+PMS3003 | PM1: 10 | PM2.5: 18 | PM10: 33 ug/m3
+MQ-7    | Aviso: 2.475 V fuera de la zona precisa del ADC
+MQ-7    | AO: 3.713 V | Rs: 336 ohm | R0 sugerido: 12 ohm
+MQ135   | AO: 3.625 V | Rs: 368 ohm | R0 sugerido: 588 ohm
+BME280  | T: 22.68 C | H: 50.86 % | P: 752.85 hPa
+DHT22   | T: 22.6 C | H: 54.3 %
+--- Tiempos (ms) | PMS: 0 | MQ7: 0 | MQ135: 0 | BME: 50 | DHT: 0 | Total: 50
+
+========== CALIDAD DEL AIRE ==========
+Ciclo anterior: 500 ms
+PMS3003 | PM1: 10 | PM2.5: 18 | PM10: 33 ug/m3
+MQ-7    | Aviso: 2.499 V fuera de la zona precisa del ADC
+MQ-7    | AO: 3.749 V | Rs: 324 ohm | R0 sugerido: 12 ohm
+MQ135   | AO: 3.655 V | Rs: 357 ohm | R0 sugerido: 571 ohm
+BME280  | T: 22.67 C | H: 50.88 % | P: 752.84 hPa
+DHT22   | T: 22.6 C | H: 54.3 %
+--- Tiempos (ms) | PMS: 0 | MQ7: 0 | MQ135: 0 | BME: 50 | DHT: 0 | Total: 50
+
+========== CALIDAD DEL AIRE ==========
+Ciclo anterior: 500 ms
+PMS3003 | PM1: 9 | PM2.5: 17 | PM10: 31 ug/m3
+MQ-7    | Aviso: 2.475 V fuera de la zona precisa del ADC
+MQ-7    | AO: 3.713 V | Rs: 336 ohm | R0 sugerido: 12 ohm
+MQ135   | AO: 3.594 V | Rs: 379 ohm | R0 sugerido: 607 ohm
+BME280  | T: 22.67 C | H: 50.88 % | P: 752.85 hPa
+DHT22   | T: 22.6 C | H: 54.3 %
+--- Tiempos (ms) | PMS: 0 | MQ7: 0 | MQ135: 0 | BME: 50 | DHT: 20 | Total: 70
+
+========== CALIDAD DEL AIRE ==========
+Ciclo anterior: 500 ms
+PMS3003 | PM1: 9 | PM2.5: 17 | PM10: 30 ug/m3
+MQ-7    | Aviso: 2.489 V fuera de la zona precisa del ADC
+MQ-7    | AO: 3.734 V | Rs: 329 ohm | R0 sugerido: 12 ohm
+MQ135   | AO: 3.658 V | Rs: 356 ohm | R0 sugerido: 569 ohm
+BME280  | T: 22.67 C | H: 50.80 % | P: 752.88 hPa
+DHT22   | T: 22.6 C | H: 54.3 %
+CSV,1509.7,9.00,17.00,30.00,2.49,,2.44,,22.67,50.80,752.88,22.60,54.30
+--- Tiempos (ms) | PMS: 0 | MQ7: 0 | MQ135: 0 | BME: 50 | DHT: 0 | Total: 50
+
+========== CALIDAD DEL AIRE ==========
+Ciclo anterior: 500 ms
+PMS3003 | PM1: 9 | PM2.5: 17 | PM10: 30 ug/m3
+MQ-7    | Aviso: 2.479 V fuera de la zona precisa del ADC
+MQ-7    | AO: 3.718 V | Rs: 334 ohm | R0 sugerido: 12 ohm
+MQ135   | AO: 3.627 V | Rs: 367 ohm | R0 sugerido: 588 ohm
+BME280  | T: 22.68 C | H: 50.72 % | P: 752.83 hPa
+DHT22   | T: 22.6 C | H: 54.3 %
+--- Tiempos (ms) | PMS: 0 | MQ7: 0 | MQ135: 0 | BME: 50 | DHT: 0 | Total: 50

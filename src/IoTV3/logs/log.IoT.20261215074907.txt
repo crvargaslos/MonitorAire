@@ -1,0 +1,372 @@
+37.35,3.00,5.00,6.00,23.44,43.49,754.26,23.30,47.00,0,0
+[0;33mW (37891) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+39.35,3.00,5.00,6.00,23.45,43.47,754.29,23.30,47.00,0,0
+[0;33mW (40301) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+41.35,2.00,5.00,6.00,23.46,43.46,754.28,23.30,47.00,0,0
+[0;33mW (42711) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+43.35,2.00,5.00,6.00,23.47,43.44,754.27,23.30,47.00,0,0
+[0;33mW (45151) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+45.35,2.00,5.00,6.00,23.18,43.39,753.89,23.30,47.10,0,0
+[0;33mW (47561) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+47.35,3.00,5.00,7.00,23.50,43.37,754.29,23.30,47.00,0,0
+49.35,3.00,5.00,7.00,23.51,43.37,754.28,23.40,47.10,0,0
+[0;33mW (49991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+51.35,3.00,5.00,7.00,23.52,43.34,754.26,23.40,47.10,0,0
+[0;33mW (52421) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+53.35,3.00,6.00,7.00,23.53,43.31,754.35,23.40,47.00,0,0
+[0;33mW (54841) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+55.35,3.00,6.00,7.00,23.55,43.33,754.27,23.40,47.10,0,0
+[0;33mW (57271) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+57.35,3.00,6.00,7.00,23.28,43.31,753.95,23.40,47.00,0,0
+59.35,3.00,6.00,7.00,23.56,43.29,754.30,23.40,47.10,0,0
+61.35,3.00,6.00,7.00,23.58,43.30,754.28,23.40,47.10,0,0
+[0;33mW (62111) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+63.35,3.00,6.00,7.00,23.58,43.29,754.29,23.40,47.10,0,0
+[0;33mW (64531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+65.35,3.00,6.00,7.00,23.59,43.27,754.30,23.40,47.10,0,0
+[0;33mW (66941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+67.35,4.00,6.00,7.00,23.61,43.25,754.25,23.50,47.10,0,0
+[0;33mW (69361) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+69.35,4.00,6.00,7.00,23.62,43.24,754.26,23.40,47.20,0,0
+71.35,4.00,6.00,7.00,23.63,43.23,754.27,23.50,47.10,0,0
+[0;33mW (71771) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+73.35,4.00,6.00,7.00,23.64,43.22,754.31,23.50,47.10,0,0
+[0;33mW (74181) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+75.35,4.00,6.00,7.00,23.66,43.22,754.29,23.50,47.10,0,0
+[0;33mW (76601) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+77.35,4.00,6.00,7.00,23.66,43.20,754.28,23.50,47.10,0,0
+[0;33mW (79021) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+79.35,4.00,5.00,6.00,23.34,43.21,753.85,23.50,47.10,0,0
+[0;33mW (81441) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+81.35,3.00,5.00,6.00,23.68,43.18,754.27,23.50,47.20,0,0
+83.35,3.00,5.00,6.00,23.69,43.20,754.24,23.50,47.20,0,0
+[0;33mW (83871) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+85.35,3.00,5.00,6.00,23.70,43.25,754.26,23.50,47.20,0,0
+[0;33mW (86281) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+87.35,3.00,5.00,7.00,23.71,43.16,754.24,23.50,47.10,0,0
+[0;33mW (88701) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+89.35,3.00,5.00,7.00,23.73,43.13,754.22,23.60,47.20,0,0
+[0;33mW (91111) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+91.35,3.00,5.00,7.00,23.74,43.14,754.28,23.60,47.10,0,0
+[0;33mW (93531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+93.35,3.00,5.00,7.00,23.76,43.13,754.25,23.60,47.00,0,0
+95.35,3.00,5.00,7.00,23.77,43.12,754.28,23.60,47.10,0,0
+[0;33mW (95941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+97.35,3.00,5.00,7.00,23.78,42.99,754.27,23.60,47.00,0,0
+[0;33mW (98351) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+99.35,3.00,5.00,7.00,23.79,42.96,754.27,23.60,46.90,0,0
+[0;33mW (100781) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+101.35,3.00,5.00,6.00,23.79,42.97,754.32,23.60,46.90,0,0
+[0;33mW (103201) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+103.35,2.00,4.00,5.00,23.79,42.95,754.23,23.70,46.90,0,0
+[0;33mW (105631) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+[0;33mW (105721) i2cdev: [0x3c at 0] Retrying operation...[0m
+[0;33mW (105721) i2cdev: [0x3c at 0] I2C op failed (Try 1, Handle 0x3fceb180): 264 (ESP_ERR_INVALID_RESPONSE).[0m
+[0;33mW (105761) i2cdev: [0x3c at 0] Retrying operation...[0m
+[1;31mE (106771) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (106771) i2cdev: [0x3c at 0] I2C op failed (Try 2, Handle 0x3fceb180): 264 (ESP_ERR_INVALID_RESPONSE).[0m
+[0;33mW (106851) i2cdev: [0x3c at 0] Retrying operation...[0m
+106.49,2.00,4.00,5.00,23.76,43.23,754.21,23.60,46.80,0,0
+[0;33mW (108061) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+[1;31mE (108711) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (108711) i2cdev: [0x3c at 0] I2C op failed (Try 0, Handle 0x3fceb180): 264 (ESP_ERR_INVALID_RESPONSE).[0m
+[0;33mW (108731) i2cdev: [0x3c at 0] Retrying operation...[0m
+108.37,2.00,4.00,5.00,23.82,44.88,754.25,23.70,46.90,0,0
+109.35,2.00,4.00,5.00,23.84,44.28,754.25,23.70,47.10,0,0
+[0;33mW (110481) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+111.35,3.00,5.00,6.00,23.84,44.01,754.25,23.70,47.10,0,0
+[0;33mW (112901) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+113.35,3.00,5.00,6.00,23.77,43.63,754.16,23.70,47.00,0,0
+[0;33mW (115321) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+115.35,3.00,5.00,7.00,23.85,43.37,754.31,23.70,46.90,0,0
+117.35,2.00,4.00,5.00,23.88,43.80,754.26,23.70,46.90,0,0
+[0;33mW (117751) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+119.35,2.00,4.00,5.00,23.87,43.17,754.22,23.70,46.80,0,0
+[0;33mW (120161) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+121.35,3.00,5.00,6.00,23.84,42.77,754.25,23.70,46.70,0,0
+[0;33mW (122581) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+123.35,3.00,5.00,6.00,23.83,42.64,754.28,23.70,46.60,0,0
+[0;33mW (124991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+125.35,3.00,5.00,6.00,23.83,42.56,754.25,23.70,46.40,0,0
+[0;33mW (127401) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+127.35,3.00,5.00,6.00,23.81,42.54,754.30,23.70,46.40,0,0
+129.35,3.00,6.00,6.00,23.80,42.49,754.29,23.70,46.30,0,0
+[0;33mW (129821) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+131.35,3.00,6.00,6.00,23.78,42.46,754.25,23.70,46.20,0,0
+[0;33mW (132231) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+133.35,2.00,5.00,5.00,23.77,42.48,754.24,23.80,46.10,0,0
+[0;33mW (134641) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+135.35,2.00,5.00,5.00,23.77,42.48,754.30,23.70,46.10,0,0
+[0;33mW (137061) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+137.35,2.00,5.00,5.00,23.75,42.52,754.30,23.70,46.00,0,0
+[0;33mW (139471) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+139.35,3.00,6.00,6.00,23.75,43.70,754.30,23.80,45.90,0,0
+141.35,3.00,6.00,7.00,23.74,44.20,754.26,23.70,46.00,0,0
+[0;33mW (141891) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+143.35,3.00,6.00,7.00,23.74,44.35,754.25,23.80,46.10,0,0
+[0;33mW (144301) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+145.35,3.00,6.00,7.00,23.74,44.10,754.30,23.80,46.20,0,0
+[0;33mW (146711) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+147.35,3.00,6.00,7.00,23.72,43.91,754.29,23.70,46.30,0,0
+[0;33mW (149151) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+149.35,3.00,6.00,7.00,23.68,43.17,754.22,23.80,46.40,0,0
+[0;33mW (151561) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+151.35,3.00,6.00,7.00,23.69,42.97,754.26,23.70,46.40,0,0
+153.35,4.00,7.00,8.00,23.68,42.82,754.23,23.80,46.30,0,0
+[0;33mW (153991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+155.35,4.00,7.00,8.00,23.67,42.75,754.28,23.80,46.20,0,0
+[0;33mW (156421) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+157.35,4.00,7.00,9.00,23.64,42.76,754.24,23.80,46.20,0,0
+[0;33mW (158841) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+159.35,4.00,7.00,9.00,23.66,42.79,754.27,23.80,46.10,0,0
+[0;33mW (161271) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+161.35,4.00,7.00,9.00,23.52,42.91,754.07,23.70,46.00,0,0
+163.35,4.00,7.00,9.00,23.62,43.01,754.26,23.70,46.00,0,0
+165.35,4.00,7.00,9.00,23.61,43.13,754.26,23.70,45.90,0,0
+[0;33mW (166121) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+167.35,4.00,7.00,9.00,23.62,43.20,754.28,23.70,45.90,0,0
+[0;33mW (168531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+169.35,4.00,7.00,9.00,23.63,43.40,754.27,23.70,45.90,0,0
+[0;33mW (170941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+171.35,4.00,7.00,9.00,23.64,43.55,754.29,23.70,45.90,0,0
+[0;33mW (173361) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+173.35,4.00,7.00,9.00,23.65,43.70,754.26,23.70,45.90,0,0
+175.35,4.00,7.00,9.00,23.66,44.02,754.24,23.70,45.90,0,0
+[0;33mW (175771) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+177.35,4.00,7.00,9.00,23.66,43.16,754.26,23.70,45.90,0,0
+[0;33mW (178181) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+179.35,4.00,7.00,10.00,23.62,43.11,754.24,23.70,45.80,0,0
+[0;33mW (180601) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+181.35,4.00,7.00,10.00,23.67,43.65,754.27,23.70,45.80,0,0
+[0;33mW (183021) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+183.35,4.00,7.00,10.00,23.56,43.30,754.13,23.70,45.80,0,0
+[0;33mW (185441) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+185.35,3.00,6.00,9.00,23.64,43.11,754.28,23.70,45.80,0,0
+187.35,3.00,6.00,9.00,23.63,43.20,754.28,23.70,45.70,0,0
+[0;33mW (187871) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+189.35,3.00,6.00,10.00,23.63,43.30,754.31,23.70,45.80,0,0
+[0;33mW (190281) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+191.35,3.00,6.00,9.00,23.62,43.30,754.26,23.70,45.80,0,0
+[0;33mW (192701) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+193.35,3.00,6.00,9.00,23.60,43.27,754.23,23.70,45.70,0,0
+[0;33mW (195111) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+195.35,3.00,6.00,9.00,23.59,43.29,754.27,23.70,45.70,0,0
+[0;33mW (197531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+197.35,3.00,6.00,9.00,23.60,43.54,754.23,23.70,45.80,0,0
+199.35,3.00,6.00,9.00,23.60,43.60,754.28,23.70,45.70,0,0
+[0;33mW (199941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+201.35,3.00,6.00,9.00,23.62,43.66,754.31,23.70,45.70,0,0
+[0;33mW (202351) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+203.35,4.00,8.00,10.00,23.66,43.56,754.33,23.70,45.70,0,0
+[0;33mW (204781) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+205.35,4.00,8.00,10.00,23.63,43.52,754.27,23.70,45.70,0,0
+[0;33mW (207201) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+207.35,4.00,8.00,10.00,23.67,43.70,754.25,23.70,45.70,0,0
+[0;33mW (209631) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+209.35,4.00,8.00,10.00,23.67,43.69,754.21,23.60,45.70,0,0
+211.35,4.00,7.00,9.00,23.76,45.30,754.30,23.60,45.90,0,0
+[0;33mW (212061) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+213.35,4.00,7.00,9.00,23.80,43.83,754.27,23.60,46.00,0,0
+[0;33mW (214481) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+215.35,4.00,7.00,9.00,23.82,43.93,754.26,23.60,46.00,0,0
+[0;33mW (216901) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+217.35,3.00,8.00,15.00,23.82,44.43,754.26,23.60,46.10,0,0
+[0;33mW (219321) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+219.35,4.00,9.00,16.00,23.88,44.68,754.27,23.60,46.30,0,0
+221.35,4.00,9.00,16.00,23.89,44.23,754.28,23.60,46.30,0,0
+[0;33mW (221751) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+223.35,4.00,9.00,16.00,23.92,46.84,754.22,23.60,46.30,0,0
+[0;33mW (224161) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+225.35,3.00,8.00,15.00,23.92,47.67,754.26,23.60,46.30,0,0
+[0;33mW (226581) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+227.35,3.00,8.00,15.00,23.93,46.12,754.29,23.60,46.30,0,0
+[0;33mW (228991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+229.35,4.00,9.00,15.00,23.96,45.89,754.25,23.60,46.40,0,0
+[0;33mW (231401) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+231.35,3.00,8.00,14.00,23.97,46.05,754.27,23.60,46.40,0,0
+233.35,3.00,8.00,14.00,23.98,44.92,754.26,23.60,46.60,0,0
+[0;33mW (233821) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+235.35,3.00,8.00,14.00,23.99,45.08,754.18,23.60,46.60,0,0
+[0;33mW (236231) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+237.35,3.00,7.00,13.00,24.03,44.38,754.22,23.60,46.70,0,0
+[0;33mW (238651) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+239.35,3.00,7.00,13.00,24.03,43.71,754.24,23.60,46.70,0,0
+[0;33mW (241061) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+241.35,4.00,9.00,14.00,24.01,43.10,754.24,23.60,46.70,0,0
+[0;33mW (243471) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+243.35,3.00,8.00,13.00,23.99,42.92,754.22,23.60,46.70,0,0
+245.35,3.00,8.00,13.00,24.02,42.77,754.28,23.60,46.70,0,0
+[0;33mW (245891) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+247.35,3.00,8.00,13.00,24.03,42.86,754.28,23.70,46.70,0,0
+[0;33mW (248301) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+249.35,4.00,9.00,14.00,24.05,42.82,754.30,23.70,46.60,0,0
+[0;33mW (250711) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+251.35,4.00,9.00,14.00,24.07,43.60,754.25,23.70,46.50,0,0
+[0;33mW (253151) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+253.35,5.00,9.00,14.00,24.07,43.15,754.21,23.70,46.70,0,0
+[0;33mW (255561) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+255.35,5.00,9.00,14.00,24.11,43.19,754.29,23.70,46.70,0,0
+257.35,5.00,9.00,14.00,24.08,43.23,754.26,23.70,46.80,0,0
+[0;33mW (257991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+259.35,5.00,9.00,14.00,24.07,43.77,754.27,23.70,46.80,0,0
+[0;33mW (260421) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+261.35,5.00,9.00,14.00,24.06,43.70,754.29,23.70,46.80,0,0
+[0;33mW (262841) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+263.35,5.00,9.00,14.00,24.06,43.90,754.27,23.70,46.70,0,0
+[0;33mW (265271) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+265.35,5.00,8.00,14.00,24.02,43.26,754.21,23.70,46.80,0,0
+267.35,4.00,8.00,10.00,24.02,43.21,754.25,23.70,46.70,0,0
+269.35,4.00,8.00,10.00,24.05,43.47,754.27,23.70,46.60,0,0
+[0;33mW (270121) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+271.35,4.00,7.00,7.00,24.07,44.03,754.28,23.70,46.60,0,0
+[0;33mW (272531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+273.35,4.00,7.00,7.00,24.08,43.94,754.32,23.70,46.70,0,0
+[0;33mW (274941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+275.35,4.00,7.00,7.00,24.09,43.90,754.23,23.70,46.70,0,0
+[0;33mW (277361) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+277.35,4.00,7.00,7.00,24.10,43.83,754.26,23.70,46.70,0,0
+279.35,4.00,7.00,7.00,24.12,44.29,754.26,23.80,46.80,0,0
+[0;33mW (279771) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+281.35,4.00,7.00,7.00,24.12,44.46,754.28,23.70,46.80,0,0
+[0;33mW (282181) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+283.35,4.00,7.00,7.00,24.12,44.30,754.27,23.70,46.90,0,0
+[0;33mW (284601) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+285.35,4.00,7.00,7.00,24.11,44.38,754.26,23.70,46.80,0,0
+[0;33mW (287021) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+287.35,4.00,7.00,7.00,24.09,45.52,754.22,23.70,46.90,0,0
+[0;33mW (289441) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+289.35,5.00,7.00,7.00,24.09,48.87,754.29,23.80,47.10,0,0
+291.35,5.00,7.00,9.00,24.03,46.79,754.29,23.80,47.30,0,0
+[0;33mW (291871) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+293.35,4.00,6.00,8.00,23.99,44.14,754.29,23.80,47.30,0,0
+[0;33mW (294281) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+295.35,4.00,6.00,9.00,23.97,43.30,754.22,23.80,47.30,0,0
+[0;33mW (296701) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+297.35,4.00,8.00,11.00,23.95,43.03,754.26,23.80,47.10,0,0
+[0;33mW (299111) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+299.35,5.00,8.00,12.00,23.93,43.52,754.25,23.80,47.00,0,0
+[0;33mW (301531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+301.35,5.00,8.00,12.00,23.91,43.45,754.25,23.80,47.00,0,0
+303.35,4.00,7.00,11.00,23.89,43.18,754.23,23.80,46.80,0,0
+[0;33mW (303941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+305.35,4.00,7.00,10.00,23.90,43.39,754.27,23.80,46.80,0,0
+[0;33mW (306351) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+307.35,4.00,7.00,10.00,23.90,45.02,754.30,23.80,46.80,0,0
+[0;33mW (308781) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+309.35,4.00,7.00,11.00,23.85,43.98,754.18,23.80,46.70,0,0
+[0;33mW (311201) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+311.35,4.00,7.00,11.00,23.89,43.47,754.25,23.80,46.80,0,0
+[0;33mW (313631) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+313.35,4.00,7.00,11.00,23.88,43.60,754.25,23.80,46.70,0,0
+315.35,4.00,7.00,11.00,23.88,43.43,754.27,23.80,46.60,0,0
+[0;33mW (316061) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+317.35,4.00,7.00,11.00,23.84,42.99,754.30,23.80,46.60,0,0
+[0;33mW (318481) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+319.35,4.00,7.00,11.00,23.81,42.78,754.31,23.80,46.50,0,0
+[0;33mW (320901) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+321.35,4.00,7.00,11.00,23.76,42.68,754.23,23.80,46.40,0,0
+[0;33mW (323321) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+323.35,3.00,6.00,9.00,23.76,42.58,754.26,23.80,46.40,0,0
+325.35,4.00,7.00,10.00,23.73,42.51,754.28,23.80,46.30,0,0
+[0;33mW (325751) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+327.35,4.00,7.00,10.00,23.70,42.66,754.32,23.80,46.20,0,0
+[0;33mW (328161) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+329.35,4.00,7.00,10.00,23.65,42.96,754.28,23.80,46.10,0,0
+[0;33mW (330581) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+331.35,3.00,6.00,9.00,23.61,43.13,754.28,23.70,46.00,0,0
+[0;33mW (332991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+333.35,3.00,6.00,9.00,23.57,43.33,754.25,23.70,46.00,0,0
+[0;33mW (335401) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+335.35,3.00,6.00,9.00,23.53,43.61,754.24,23.70,46.00,0,0
+337.35,3.00,6.00,9.00,23.45,43.75,754.29,23.70,45.90,0,0
+[0;33mW (337821) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+339.35,3.00,6.00,9.00,23.35,43.95,754.27,23.70,45.90,0,0
+[0;33mW (340231) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+341.35,3.00,6.00,9.00,23.28,44.15,754.27,23.70,45.90,0,0
+[0;33mW (342641) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+343.35,3.00,6.00,9.00,23.19,43.70,754.26,23.70,46.00,0,0
+[0;33mW (345061) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+345.35,3.00,5.00,8.00,23.10,43.48,754.25,23.70,45.90,0,0
+[0;33mW (347471) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+347.35,2.00,5.00,7.00,23.02,43.35,754.26,23.70,45.80,0,0
+349.35,3.00,6.00,8.00,22.99,43.67,754.28,23.70,45.70,0,0
+[0;33mW (349891) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+351.35,3.00,6.00,8.00,22.98,43.86,754.24,23.60,45.60,0,0
+[0;33mW (352301) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+353.35,3.00,6.00,8.00,22.90,43.83,754.23,23.60,45.60,0,0
+[0;33mW (354711) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+355.35,3.00,6.00,8.00,22.85,44.40,754.20,23.60,45.50,0,0
+[0;33mW (357151) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+357.35,3.00,6.00,8.00,22.77,44.43,754.08,23.60,45.50,0,0
+[0;33mW (359561) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+359.35,4.00,6.00,9.00,22.75,44.31,754.10,23.60,45.60,0,0
+361.35,4.00,7.00,10.00,22.68,44.39,754.10,23.60,45.50,0,0
+[0;33mW (361991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+363.35,4.00,7.00,10.00,22.63,44.47,754.05,23.50,45.40,0,0
+[0;33mW (364421) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+365.35,4.00,7.00,10.00,22.60,44.57,754.02,23.50,45.40,0,0
+[0;33mW (366841) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+367.35,3.00,7.00,9.00,22.56,44.71,753.98,23.50,45.40,0,0
+[0;33mW (369271) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+369.35,3.00,7.00,9.00,22.46,44.67,753.86,23.50,45.40,0,0
+371.35,3.00,7.00,9.00,22.43,44.52,753.88,23.40,45.40,0,0
+373.35,3.00,6.00,9.00,22.38,44.66,753.89,23.50,45.40,0,0
+[0;33mW (374121) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+375.35,3.00,6.00,9.00,22.30,44.28,753.91,23.40,45.30,0,0
+[0;33mW (376531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+377.35,3.00,6.00,9.00,22.23,44.15,753.92,23.40,45.30,0,0
+[0;33mW (378941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+379.35,3.00,6.00,9.00,22.09,43.89,753.96,23.40,45.20,0,0
+[0;33mW (381361) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+381.35,3.00,6.00,9.00,21.94,43.88,753.95,23.40,45.00,0,0
+383.35,3.00,6.00,9.00,21.80,44.04,753.96,23.30,44.80,0,0
+[0;33mW (383771) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+385.35,3.00,6.00,9.00,21.65,44.34,753.92,23.30,44.70,0,0
+[0;33mW (386181) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+387.35,3.00,6.00,9.00,21.53,44.58,753.89,23.20,44.60,0,0
+[0;33mW (388601) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+389.35,3.00,6.00,9.00,21.27,44.33,753.87,23.20,44.50,0,0
+[0;33mW (391021) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+391.35,3.00,6.00,9.00,21.08,44.37,753.80,23.20,44.30,0,0
+[0;33mW (393441) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+393.35,4.00,6.00,8.00,21.04,44.60,753.90,23.10,44.10,0,0
+395.35,4.00,6.00,8.00,20.83,44.93,753.96,23.10,44.00,0,0
+[0;33mW (395871) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+397.35,3.00,6.00,8.00,20.54,45.20,753.93,23.00,43.80,0,0
+[0;33mW (398281) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+399.35,3.00,6.00,8.00,20.31,45.72,753.94,23.00,43.70,0,0
+[0;33mW (400701) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+401.35,4.00,5.00,7.00,20.12,46.13,753.91,22.90,43.60,0,0
+[0;33mW (403111) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+403.35,4.00,5.00,7.00,19.87,46.59,753.90,22.90,43.50,0,0
+[0;33mW (405531) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+405.35,4.00,5.00,7.00,19.59,47.30,753.93,22.80,43.40,0,0
+407.35,3.00,5.00,7.00,19.26,47.83,753.96,22.70,43.30,0,0
+[0;33mW (407941) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+409.35,3.00,5.00,6.00,19.19,48.14,754.00,22.60,43.30,0,0
+[0;33mW (410351) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+5.35,0.00,1.00,1.00,20.53,46.77,754.19,20.20,48.30,0,0
+[0;33mW (6481) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+7.35,0.00,1.00,1.00,20.50,46.67,754.16,20.20,48.30,0,0
+[0;33mW (8901) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+9.35,0.00,1.00,1.00,20.57,46.45,754.09,20.20,48.40,0,0
+[0;33mW (11321) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+11.35,0.00,1.00,1.00,20.77,46.30,754.17,20.20,48.40,0,0
+13.35,0.00,1.00,1.00,20.90,46.15,754.17,20.20,48.40,0,0
+[0;33mW (13751) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+15.35,0.00,1.00,1.00,21.01,45.90,754.16,20.20,48.50,0,0
+[0;33mW (16161) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+17.35,0.00,0.00,1.00,21.16,45.64,754.18,20.20,48.50,0,0
+[0;33mW (18581) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+19.35,0.00,0.00,1.00,21.27,45.48,754.20,20.20,48.50,0,0
+[0;33mW (20991) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+21.35,0.00,1.00,2.00,21.31,45.48,754.17,20.20,48.60,0,0
+[0;33mW (23401) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+23.35,0.00,1.00,2.00,21.28,45.29,754.14,20.10,48.60,0,0
+25.35,0.00,1.00,2.00,21.41,45.24,754.18,20.10,48.80,0,0
+[0;33mW (25821) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+27.35,0.00,1.00,2.00,21.55,44.62,754.17,20.10,48.80,0,0
+[0;33mW (28231) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+29.35,0.00,1.00,2.00,21.59,44.38,754.16,20.10,48.90,0,0
+[0;33mW (30651) AIR_MONITOR: Wi-Fi desconectado; intentando reconectar[0m
+31.35,0.00,1.00,2.00,21.70,44.33,754.16,20.10,49.00,0,0
