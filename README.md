@@ -227,7 +227,7 @@ Se organizaron los bloques funcionales:
 8. Protección ESD.
 9. Interfaces para adición posible de sensores de gases.
 
-![PCB](schem.png)
+![PCB](./images/schem.png)
 
 #### 7.2. Selección de huellas
 
@@ -251,7 +251,7 @@ Luego finalizado el diseño, KiCad permite generar los archivos necesarios para 
 
 ---
 
-![Ruteo](./images/Layout.png.png)
+![Ruteo](./images/Layout.png)
 ![3D](./images/visor3dpcb.png)
 
 ### 8. Fabricación de la PCB mediante PCBWay
