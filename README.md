@@ -8,9 +8,10 @@ Integrantes:
 # **Contenido**
 1. [Planteamiento y funcionamiento del sistema de monitoreo de calidad del aire](#1-planteamiento-y-funcionamiento-del-sistema-de-monitoreo-de-calidad-del-aire)
 2. [Arquitectura general de funcionamiento](#2-arquitectura-general-de-funcionamiento)
-3. [Plan de trabajo](#3-plan-de-trabajo-fases-y-entregables)
-4. [Cumplimiento de los criterios de diseño](#4-cumplimiento-de-criterios-de-diseño)
-
+3. [Estación de calidad de aire](#3-estación-de-calidad-de-aire---miniproyecto-1)
+4. [Comunicación de sistema de monitoreo de aire](#14-sistema-de-entrenamiento-de-estación-de-monitoreo-de-aire---mini-proyecto-2)
+5. [Estado de desarrollo](#19-estado-del-desarrollo)
+5. [Conclusiones](#20-conclusiones)
 
 ## 1. Planteamiento y funcionamiento del sistema de monitoreo de calidad del aire
 
